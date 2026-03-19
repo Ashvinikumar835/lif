@@ -1,0 +1,5 @@
+.pytest_cache/
+.venv/
+sim_build/
+__pycache__/
+*.pyc
